@@ -968,6 +968,7 @@ void HandleInputChooseMove(enum BattlerId battler)
                 gBattleStruct->gimmick.usableGimmick[battler] = GIMMICK_DYNAMAX;
                 gBattleStruct->gimmick.playerSelect = TRUE;
             }
+            ReloadMoveNames(battler);
             DestroyGimmickTriggerSprite();
             CreateGimmickTriggerSprite(battler);
 
