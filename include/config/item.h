@@ -37,7 +37,7 @@
 #define I_REPEL_LURE_MENU           TRUE    // TRUEの場合、使用中の「スプレー」や「コロン」の効果が切れた際、次どれを使うかを選択できるようになります。VAR_LAST_REPEL_LURE_USEDが0でない場合、カーソル位置がそこに保存されます。
 
 // バトルサーチャー
-#define I_VS_SEEKER_CHARGING        FLAG_EXPANSION_VS_SEEKER_CHARGING // このフラグが設定されると、バトルサーチャーの機能が有効になります。プレイヤーがバトルサーチャーを所持している間は、エントリーコールによる再戦機能は動作しなくなります。バトルサーチャーに関するドキュメントは `docs/tutorials/vs_seeker.md` にあります。
+#define I_VS_SEEKER_CHARGING        0 // このフラグが設定されると、バトルサーチャーの機能が有効になります。プレイヤーがバトルサーチャーを所持している間は、エントリーコールによる再戦機能は動作しなくなります。バトルサーチャーに関するドキュメントは `docs/tutorials/vs_seeker.md` にあります。
 #define I_SHOW_NO_ID_TRAINER        DISABLED_ON_RELEASE   // TRUEに設定すると、トレーナータイプはあるものの表示されるトレーナーIDがないオブジェクトイベントは、クエスチョンマーク（?）で表示されます。バトルサーチャーにどのような反応をさせるべきか認識させるために、スクリプトの冒頭に `vsseeker_rematchid TRAINER_ID` を追加しておくとよいでしょう。
 
 // ORAS ダウジングマシン
