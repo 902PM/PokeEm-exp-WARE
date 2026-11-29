@@ -198,6 +198,7 @@
 #define B_MOODY_ACC_EVASION             GEN_7      // 第8世代以降、「ムラっけ」で命中率と回避率を上げることはできなくなりました。
 #define B_FLASH_FIRE_FROZEN             GEN_LATEST // 第5世代以降、「もらいび」はこおり状態でも発動し、こおり状態は回復しません。
 #define B_SYNCHRONIZE_TOXIC             GEN_LATEST // 第5世代以降、「シンクロ」を持つポケモンがもうどく状態になった場合、相手ももうどく状態になります。それ以前の世代では、相手は通常のどく状態になっていました。
+#define B_PRESSURE_ALLIES               GEN_LATEST // 第5世代以降、「プレッシャー」によって味方のPP消費量が増えることはなくなりました。
 #define B_UPDATED_INTIMIDATE            GEN_LATEST // 第8世代以降、「いかく」は特性「せいしんりょく」「きもったま」「マイペース」「どんかん」を持つ相手には効果がありません。また、戦闘中に発動します。
 #define B_OBLIVIOUS_TAUNT               GEN_LATEST // 第6世代以降、「どんかん」を持つポケモンは「ちょうはつ」を受けません。
 #define B_STURDY                        GEN_LATEST // 第5世代以降、「がんじょう」を持つポケモンは、他のポケモンの攻撃や混乱によるダメージを受けてHPが満タンの状態から0になるような場合でも、HPが1残るようになります。
