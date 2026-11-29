@@ -11,7 +11,7 @@ Common_EventScript_MoveRelearnerDynMultiChoice::
 	dynmultipush MoveRelearner_Text_EggMoves, 1
 	dynmultipush MoveRelearner_Text_TMMoves, 2
 	dynmultipush MoveRelearner_Text_TutormoveMoves, 3
-	dynmultipush MoveRelearner_Text_FrontierFullMoves, 4
+	dynmultipush MoveRelearner_Text_MySelectionMoves, 4
 	dynmultipush MoveRelearner_Text_SeeYa, 5
 	dynmultistack 0, 0, FALSE, 6, 0, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
@@ -20,7 +20,7 @@ Common_EventScript_MoveRelearnerDynMultiChoice::
 	case 1, MoveRelearner_EventScript_TeachEggMoves
 	case 2, MoveRelearner_EventScript_TeachTMMoves
 	case 3, MoveRelearner_EventScript_TeachTutorMoves
-	case 4, MoveRelearner_EventScript_TeachFrontierFullMoves
+	case 4, MoveRelearner_EventScript_TeachMySelectionMoves
 	case 5, MoveRelearner_EventScript_PleaseComeAgain
 MoveRelearner_EventScript_PleaseComeAgain:
 	msgbox MoveRelearner_Text_ThankYouComeAgain, MSGBOX_DEFAULT
@@ -40,7 +40,7 @@ MoveRelearner_EventScript_PushTutorMoves:
 	return
 
 MoveRelearner_EventScript_PushFrontierFullMoves:
-	dynmultipush MoveRelearner_Text_FrontierFullMoves, 4
+	dynmultipush MoveRelearner_Text_MySelectionMoves, 4
 	return
 
 MoveRelearner_EventScript_TeachLevelUpMoves:
@@ -67,9 +67,9 @@ MoveRelearner_EventScript_TeachTutorMoves:
 	goto MoveRelearner_EventScript_TeachMove
 	end
 
-MoveRelearner_EventScript_TeachFrontierFullMoves:
-	setmoverelearnerstate MOVE_RELEARNER_FRONTIER_FULL_MOVES
-	bufferstring STR_VAR_3, MoveRelearner_Text_FrontierFullMoveLWR
+MoveRelearner_EventScript_TeachMySelectionMoves:
+	setmoverelearnerstate MOVE_RELEARNER_MY_SELECTION_MOVES
+	bufferstring STR_VAR_3, MoveRelearner_Text_MySelectionMoveLWR
 	goto MoveRelearner_EventScript_TeachMove
 	end
 
@@ -109,9 +109,3 @@ MoveRelearner_EventScript_AnythingElse::
 	waitmessage
 	goto Common_EventScript_MoveRelearnerDynMultiChoice
 	end
-
-MoveRelearner_Text_FrontierFullMoves::
-	.string "フロンティアわざ$"
-
-MoveRelearner_Text_FrontierFullMoveLWR::
-	.string "フロンティアわざ$"

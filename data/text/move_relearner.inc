@@ -43,6 +43,12 @@ MoveRelearner_Text_TMMoveLWR::
 MoveRelearner_Text_TutorMoveLWR::
 	.string "おしえわざ$"
 
+MoveRelearner_Text_MySelectionMoves::
+	.string "たいせんわざ$"
+
+MoveRelearner_Text_MySelectionMoveLWR::
+	.string "たいせんわざ$"
+
 MoveRelearner_Text_MoveLWR::
 	.string "わざ$"
 
